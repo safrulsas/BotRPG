@@ -1,0 +1,2 @@
+# BotRPG
+Discord bot RPG :)
