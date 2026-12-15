@@ -9,8 +9,8 @@ import discord
 from rpg_help import bantuan
 
 PREFIX = "!"
-RPG_CHANNEL_IDS = []  # ID CHANNEL tertentu 
-ADMIN_IDS = []        # isi ID Discord-mu (angka) supaya jadi admin, contoh: [123456789012345678]
+RPG_CHANNEL_IDS = []  # ID CHANNEL tertentu (int)
+ADMIN_IDS = []        # isi ID Discord-mu (int) supaya jadi admin, contoh: [123456789012345678]
 FILE_DATA = "rpg_data.json"
 CASH, GEM = "💵", "💎"
 
